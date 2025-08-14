@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    var iosLink = "https://apps.apple.com/th/app/arm-lastwar/id6670686007";
+    var androidLink = "https://play.google.com/store/apps/details?id=com.arm.lastwar"; 
+    var pcLink = "https://www.armlastwar.com";
+
+    var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+    if (/android/i.test(ua)) {
+      window.location.replace(androidLink);
+    } else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+      window.location.replace(iosLink);
+    } else {
+      window.location.replace(pcLink);
+    }
+  </script>
+</head>
+<body>
+  <p>กำลังพาคุณไปยังหน้าดาวน์โหลดเกม ARM LASTWAR...</p>
+</body>
+</html>
